@@ -1,7 +1,7 @@
 {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "lastSpot": 42.26,
-  "lastChecked": "2027-01-02 23:24 (سلێمانی)",
+  "lastChecked": "2027-01-03 00:00 (سلێمانی)",
   "lastReportDate": "2027-01-01",
   "lastWeeklyReportDate": "2027-01-01",
   "dailySignals": [],
@@ -158,7 +158,7 @@
     }
   ],
   "newsCache": {
-    "fetchedAt": 1798921477402,
+    "fetchedAt": 1798923615519,
     "events": [
       {
         "title": "President Trump Speaks",
@@ -187,7 +187,7 @@
     ]
   },
   "marketData": {
-    "updatedAt": "2027-01-02 23:24",
+    "updatedAt": "2027-01-03 00:00",
     "basis": 0,
     "newsBlocked": false,
     "daily": {
@@ -248,30 +248,30 @@
     "weekly": {
       "zones": [
         {
-          "price": 43.12,
-          "low": 42.89,
-          "high": 43.35,
+          "price": 43.14,
+          "low": 42.91,
+          "high": 43.37,
           "label": "بەرگریی 1D",
           "role": "RESISTANCE"
         },
         {
-          "price": 42.33,
-          "low": 42.1,
-          "high": 42.56,
+          "price": 42.35,
+          "low": 42.12,
+          "high": 42.58,
           "label": "PWH (لووتکەی هەفتەی پێشوو) (+2 بەهێزتر)",
           "role": "RESISTANCE"
         },
         {
-          "price": 41.18,
-          "low": 40.95,
-          "high": 41.41,
+          "price": 41.2,
+          "low": 40.97,
+          "high": 41.43,
           "label": "پاڵپشتیی 1D",
           "role": "SUPPORT"
         },
         {
-          "price": 40.55,
-          "low": 40.32,
-          "high": 40.78,
+          "price": 40.58,
+          "low": 40.35,
+          "high": 40.81,
           "label": "پاڵپشتیی 1D",
           "role": "SUPPORT"
         }
@@ -316,7 +316,7 @@
     ]
   },
   "lockedZones": {
-    "dailyDate": "2027-01-02",
+    "dailyDate": "2027-01-03",
     "daily": [
       {
         "price": 42.66,
@@ -347,33 +347,33 @@
         "role": "SUPPORT"
       }
     ],
-    "weeklyKey": "2027-W01",
+    "weeklyKey": "2027-W02",
     "weekly": [
       {
-        "price": 43.12,
-        "low": 42.89,
-        "high": 43.35,
+        "price": 43.14,
+        "low": 42.91,
+        "high": 43.37,
         "label": "بەرگریی 1D",
         "role": "RESISTANCE"
       },
       {
-        "price": 42.33,
-        "low": 42.1,
-        "high": 42.56,
+        "price": 42.35,
+        "low": 42.12,
+        "high": 42.58,
         "label": "PWH (لووتکەی هەفتەی پێشوو) (+2 بەهێزتر)",
         "role": "RESISTANCE"
       },
       {
-        "price": 41.18,
-        "low": 40.95,
-        "high": 41.41,
+        "price": 41.2,
+        "low": 40.97,
+        "high": 41.43,
         "label": "پاڵپشتیی 1D",
         "role": "SUPPORT"
       },
       {
-        "price": 40.55,
-        "low": 40.32,
-        "high": 40.78,
+        "price": 40.58,
+        "low": 40.35,
+        "high": 40.81,
         "label": "پاڵپشتیی 1D",
         "role": "SUPPORT"
       }
